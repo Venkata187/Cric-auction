@@ -1,0 +1,17 @@
+{
+  "name": "auction-arena",
+  "private": true,
+  "workspaces": ["frontend", "backend", "db", "shared"],
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "dev": "concurrently -k -n backend,frontend \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "build": "npm run build -w backend && npm run build -w frontend",
+    "test": "npm run test -w backend",
+    "migrate": "npm run migrate -w db",
+    "import-players": "npm run import-players -w db",
+    "import-overseas": "npm run import-overseas -w db --",
+    "compute-ratings": "npm run compute-ratings -w db"
+  },
+  "overrides": { "ws": "^8.23.0" },
+  "devDependencies": { "concurrently": "^9.2.1", "typescript": "~5.9.3" }
+}

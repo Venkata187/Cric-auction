@@ -1,0 +1,409 @@
+player_id,player_name,country,is_overseas,source,evidence
+00ea847a,MA Agarwal,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/i84JgHWTXB1sBKJnnYTJQ/ae2c10e65b6b601f4f065e0aed45deec/TATA_IPL_2023_Player_Auction_List.pdf#page=1,IPL 2023 auction list
+025c4400,MJ Suthar,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+02dfebbe,Yash Raj Punja,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=2,IPL 2026 auction list
+030f3089,K Yadav,India,false,https://en.wikipedia.org/wiki/Kuldip_Yadav,Kuldip Yadav domestic cricket profile (Cricinfo ID 1206495)
+03806cf8,JR Hazlewood,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+03a83c50,V Viyaskanth,Sri Lanka,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1502050 on 2025-11-22
+0404d43c,Liton Das,Bangladesh,true,https://cricsheet.org/downloads/tests_male_json.zip,Cricsheet international match 1532487 on 2026-05-20
+0494fa6e,Vishnu Vinod,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+04a418e8,R Parag,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1439895 on 2024-10-12
+08548b13,PHKD Mendis,Sri Lanka,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512768 on 2026-02-28
+0890552f,A Manohar,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=2,IPL 2027 auction list
+0994d0ae,V Shankar,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=1,IPL 2026 auction list
+0a3d54b9,VR Aaron,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/4uWL0ZpUcDe51UAfaVq45m/44a89146cc35057b6e4cd1349761a012/IPL_2024_Auction_List_Nov_12.pdf#page=2,IPL 2024 auction list
+0a476045,S Dhawan,India,false,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1340847 on 2022-12-10
+0a509d6b,RK Singh,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512761 on 2026-02-22
+0a67aec0,Akash Deep,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+0a8fce53,Mustafizur Rahman,Bangladesh,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=2,IPL 2026 auction list
+0b60eb09,KA Maharaj,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+0bacade8,Rahmanullah Gurbaz,Afghanistan,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=1,IPL 2026 auction list
+0c9652b0,HR Shokeen,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=5,IPL 2027 auction list
+0ebfb1ad,E Lewis,West Indies,true,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1472530 on 2025-08-12
+0f721006,JO Holder,West Indies,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=2,IPL 2026 auction list
+107c26fb,KT Maphaka,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=4,IPL 2027 auction list
+11061889,SR Dubey,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=6,IPL 2025 auction list
+11614d87,D Pretorius,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=5,IPL 2026 auction list
+119678fd,KV Sharma,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=2,IPL 2026 auction list
+12314277,Arshad Khan,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+12b610c2,TM Head,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/4uWL0ZpUcDe51UAfaVq45m/44a89146cc35057b6e4cd1349761a012/IPL_2024_Auction_List_Nov_12.pdf#page=1,IPL 2024 auction list
+133bbd61,Brijesh Sharma,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=6,IPL 2026 auction list
+1399b39c,Anmolpreet Singh,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=3,IPL 2027 auction list
+13c35c9e,TG Southee,New Zealand,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=7,IPL 2025 auction list
+13fc5c6d,DS Rathi,India,false,https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced,IPL 2027 domestic retention list
+14f96089,A Zampa,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+172dff15,C Bosch,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=8,IPL 2025 auction list
+1a2676c5,SA Abbott,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=2,IPL 2026 auction list
+1abb78f8,SN Thakur,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+1ac746c8,Atharva Taide,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=2,IPL 2027 auction list
+1b7b0fa7,Vivrant Sharma,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=5,IPL 2026 auction list
+1c17e270,RV Uthappa,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 885971 on 2015-07-19
+1c84109e,MD Choudhary,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+1dc12ab9,SK Raina,India,false,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1119548 on 2018-07-17
+1e030637,V Puthur,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=3,IPL 2027 auction list
+1e66c162,JD Unadkat,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+1ee08e9a,JA Richardson,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=4,IPL 2026 auction list
+1fc6ef83,SD Hope,West Indies,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+21d4e29b,Navdeep Saini,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=4,IPL 2026 auction list
+235c2bb6,H Klaasen,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/i84JgHWTXB1sBKJnnYTJQ/ae2c10e65b6b601f4f065e0aed45deec/TATA_IPL_2023_Player_Auction_List.pdf#page=1,IPL 2023 auction list
+23cca426,OF Smith,West Indies,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1381220 on 2023-08-12
+23eeb873,DL Chahar,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1389394 on 2023-12-01
+244048f6,Arshdeep Singh,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+245c97cb,TS Mills,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=8,IPL 2025 auction list
+249abedf,Jalaj S Saxena,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=4,IPL 2026 auction list
+249d60c9,AU Rashid,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+25228673,Harsh Dubey,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=7,IPL 2025 auction list
+266849c1,R Goyal,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=4,IPL 2026 auction list
+26989d80,Shashank Singh,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/4uWL0ZpUcDe51UAfaVq45m/44a89146cc35057b6e4cd1349761a012/IPL_2024_Auction_List_Nov_12.pdf#page=3,IPL 2024 auction list
+26a85969,R Dhawan,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1007655 on 2016-06-18
+26d041c4,Sikandar Raza,Zimbabwe,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=4,IPL 2025 auction list
+26d76ad9,Virat Singh,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=7,IPL 2026 auction list
+271f83cd,SA Yadav,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512773 on 2026-03-08
+280fff14,Sakib Hussain,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=3,IPL 2026 auction list
+28c78fb3,Harpreet Singh,United Arab Emirates,true,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1531700 on 2026-05-03
+29e95537,AM Rahane,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+2a2e6343,DT Christian,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/3tHHAvCyjV0LHf4ywUCMJL/17e9f79968f333cebca7e66af5761330/VIVO-IPL-2021-Player-Auction-List.pdf#page=3,IPL 2021 auction list
+2b801189,Mayank Rawat,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=5,IPL 2027 auction list
+2c25d4f5,D Padikkal,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+2cdce1be,C Sakariya,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=3,IPL 2027 auction list
+2cffab74,Mukesh Kumar,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+2d140b79,AA Kulkarni,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=4,IPL 2025 auction list
+2e171977,AR Patel,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512773 on 2026-03-08
+2e78f685,KR Sen,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=2,IPL 2027 auction list
+2e81a32d,B Kumar,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+2ed569a0,RD Chahar,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1273753 on 2021-11-08
+2f49c897,Mohammed Siraj,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512721 on 2026-02-07
+2f9d0389,LH Ferguson,New Zealand,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+30a45b23,SPD Smith,Australia,true,https://cricsheet.org/downloads/tests_male_json.zip,Cricsheet international match 1455615 on 2026-01-08
+30df8c66,Simarjeet Singh,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=3,IPL 2027 auction list
+3204c99f,G Coetzee,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=3,IPL 2027 auction list
+32198ae0,MC Henriques,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/i84JgHWTXB1sBKJnnYTJQ/ae2c10e65b6b601f4f065e0aed45deec/TATA_IPL_2023_Player_Auction_List.pdf#page=4,IPL 2023 auction list
+3241e3fd,N Pooran,West Indies,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/i84JgHWTXB1sBKJnnYTJQ/ae2c10e65b6b601f4f065e0aed45deec/TATA_IPL_2023_Player_Auction_List.pdf#page=1,IPL 2023 auction list
+327b58d3,PVD Chameera,Sri Lanka,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=4,IPL 2027 auction list
+3355b542,F du Plessis,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+33ffc3dd,R Sanjay Yadav,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=5,IPL 2026 auction list
+350bb1b1,AF Milne,New Zealand,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=3,IPL 2027 auction list
+35f173a0,MP Breetzke,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=4,IPL 2025 auction list
+36619795,Zeeshan Ansari,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+372455c4,Q de Kock,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=1,IPL 2026 auction list
+378daa89,Aman Hakim Khan,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=5,IPL 2027 auction list
+39a2dfa8,R Tewatia,India,false,https://www.wisden.com/amp/series/tata-ipl-2022/cricket-news/ipl-2022-auction-full-list-of-players-registered-for-the-mega-auction-indian-premier-league,Wisden 2022 IPL auction list
+39ed0d2f,KS Sharma,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/3tHHAvCyjV0LHf4ywUCMJL/17e9f79968f333cebca7e66af5761330/VIVO-IPL-2021-Player-Auction-List.pdf#page=2,IPL 2021 auction list
+3a60e0b5,WD Parnell,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=8,IPL 2025 auction list
+3b53243a,XC Bartlett,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=6,IPL 2025 auction list
+3c28853f,Sediqullah Atal,Afghanistan,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=2,IPL 2026 auction list
+3c55c703,JG Bethell,England,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512772 on 2026-03-05
+3cea23da,N Sindhu,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+3d284ca3,PD Salt,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/4uWL0ZpUcDe51UAfaVq45m/44a89146cc35057b6e4cd1349761a012/IPL_2024_Auction_List_Nov_12.pdf#page=1,IPL 2024 auction list
+3d8feaf8,MR Marsh,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+3fb19989,MA Starc,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+3ff033bb,MD Shanaka,Sri Lanka,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=2,IPL 2026 auction list
+402f8494,RJ Gleeson,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=5,IPL 2027 auction list
+4125d931,J Suchith,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=4,IPL 2026 auction list
+449f4e3c,B Muzarabani,Zimbabwe,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=3,IPL 2027 auction list
+44a89551,KS Bharat,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=1,IPL 2026 auction list
+44aac2f0,Arjun Tendulkar,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+45a43fe2,RD Gaikwad,India,false,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1479575 on 2025-12-06
+45eda7c8,CA Lynn,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/i84JgHWTXB1sBKJnnYTJQ/ae2c10e65b6b601f4f065e0aed45deec/TATA_IPL_2023_Player_Auction_List.pdf#page=3,IPL 2023 auction list
+462411b3,JJ Bumrah,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512773 on 2026-03-08
+465aa633,N Burger,South Africa,true,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1479574 on 2025-12-03
+4663bd23,TL Seifert,New Zealand,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512773 on 2026-03-08
+46a9bea1,TU Deshpande,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1420227 on 2024-07-14
+470f446b,V Suryavanshi,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=8,IPL 2025 auction list
+4885bbe6,Yudhvir Singh,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=2,IPL 2027 auction list
+48a1d7b7,SO Hetmyer,West Indies,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512770 on 2026-03-01
+4933f499,JP Behrendorff,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=5,IPL 2026 auction list
+495d42a5,R Ashwin,India,false,https://cricsheet.org/downloads/tests_male_json.zip,Cricsheet international match 1426556 on 2024-12-08
+4a8a2e3b,MS Dhoni,India,false,https://www.iplt20.com/news/article/tata-ipl-2026-player-retentions-announced,IPL 2026 domestic retention list
+4ae1755b,HC Brook,England,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512772 on 2026-03-05
+4b31f3a3,Yash Thakur,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+4bd09374,Akash Madhwal,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=2,IPL 2026 auction list
+4c5d73db,CR Woakes,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/4uWL0ZpUcDe51UAfaVq45m/44a89146cc35057b6e4cd1349761a012/IPL_2024_Auction_List_Nov_12.pdf#page=1,IPL 2024 auction list
+4d7f517e,AJ Hosein,West Indies,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=1,IPL 2026 auction list
+50c09020,Ashok Sharma,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=2,IPL 2026 auction list
+50c6bc2b,LS Livingstone,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=1,IPL 2026 auction list
+51ec3919,T Vijay,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=9,IPL 2025 auction list
+52294a79,H Sharma,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=3,IPL 2026 auction list
+529eb9e0,OC McCoy,West Indies,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1489968 on 2025-09-27
+548516a6,Ravi Singh,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+54e52590,Vijaykumar Vyshak,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+5574750c,JC Archer,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+56ab442f,NM Coulter-Nile,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/i84JgHWTXB1sBKJnnYTJQ/ae2c10e65b6b601f4f065e0aed45deec/TATA_IPL_2023_Player_Auction_List.pdf#page=4,IPL 2023 auction list
+5724e517,Tanush Kotian,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=5,IPL 2027 auction list
+5750bcb4,E Malinga,Sri Lanka,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1507720 on 2026-02-01
+57ca01b3,Kumar Kushagra,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+57ee1fde,YS Chahal,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+59559bc2,J Overton,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/i84JgHWTXB1sBKJnnYTJQ/ae2c10e65b6b601f4f065e0aed45deec/TATA_IPL_2023_Player_Auction_List.pdf#page=4,IPL 2023 auction list
+5b615e7c,Raghu Sharma,India,false,https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced,IPL 2027 domestic retention list
+5b7ab5a9,CV Varun,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512773 on 2026-03-08
+5b8c830e,KH Pandya,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1262758 on 2021-07-25
+5bb1a1c4,I Sharma,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=3,IPL 2027 auction list
+5d1e7582,BKG Mendis,Sri Lanka,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+5d2eea49,Kartik Tyagi,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=2,IPL 2026 auction list
+5f547c8b,Rashid Khan,Afghanistan,true,https://www.iplt20.com/news/article/quick-stats-m1-srh-vs-rcb,Official IPL Afghanistan overseas player profile
+5ffc0565,V Nigam,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=5,IPL 2025 auction list
+60500956,RV Patel,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=5,IPL 2026 auction list
+60aa2db3,LG Pretorius,South Africa,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1477609 on 2026-01-27
+62175638,Karim Janat,Afghanistan,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=7,IPL 2025 auction list
+62af8546,Mohammad Nabi,Afghanistan,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=3,IPL 2027 auction list
+64775749,RP Meredith,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=2,IPL 2027 auction list
+64839cb3,M Pathirana,Sri Lanka,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512748 on 2026-02-16
+650d5e49,R Powell,West Indies,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512770 on 2026-03-01
+65b6943c,L Wood,England,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512723 on 2026-02-08
+663b5e34,PN Mankad,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=5,IPL 2025 auction list
+68c56d09,KA Jamieson,New Zealand,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=2,IPL 2026 auction list
+6a26221c,AK Markram,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+6b19d823,A Mishra,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1034829 on 2017-02-01
+6b2ff18f,SB Dubey,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+6c19c6e5,YBK Jaiswal,India,false,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1479575 on 2025-12-06
+6c79c098,DA Payne,England,true,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1281446 on 2022-06-22
+6c882e9a,PBB Rajapaksa,Sri Lanka,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1502049 on 2025-11-20
+709b0bac,SS Tiwary,India,false,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 467887 on 2010-12-10
+70d205c9,AT Rayudu,India,false,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1168244 on 2019-03-08
+7210d461,Yash Dayal,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/4uWL0ZpUcDe51UAfaVq45m/44a89146cc35057b6e4cd1349761a012/IPL_2024_Auction_List_Nov_12.pdf#page=1,IPL 2024 auction list
+73ad96ed,DJ Hooda,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1348651 on 2023-02-01
+73c18486,KR Mayers,West Indies,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=5,IPL 2026 auction list
+740742ef,RG Sharma,India,false,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1490233 on 2026-01-18
+752f7486,Ishan Kishan,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+759ac88f,MM Sharma,India,false,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 903601 on 2015-10-25
+765a4731,Mukesh Choudhary,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+77255a9e,RA Tripathi,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1348651 on 2023-02-01
+77b1aa15,Harshit Rana,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1490237 on 2026-01-28
+798cc28e,KM Asif,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=4,IPL 2027 auction list
+7a8bd078,S Gopal,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+7b44eb3e,Shivang Kumar,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=1,IPL 2026 auction list
+7b679de5,Kartik Sharma,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=2,IPL 2026 auction list
+7c3b3b78,VG Arora,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+7c3c0337,Auqib Nabi,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=1,IPL 2026 auction list
+7c7d63a2,AJ Tye,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=8,IPL 2025 auction list
+7d92277a,Mujeeb Ur Rahman,Afghanistan,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+7dc35884,Shakib Al Hasan,Bangladesh,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=7,IPL 2025 auction list
+7dcb9bc9,M Shahrukh Khan,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+7f048519,DJ Willey,England,true,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1384435 on 2023-11-11
+800d2d97,JM Sharma,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1479580 on 2025-12-19
+80b2fb19,Prince Yadav,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=6,IPL 2025 auction list
+81049310,J Yadav,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=4,IPL 2025 auction list
+81c08fa3,Umran Malik,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=2,IPL 2027 auction list
+81c36ee9,M Jansen,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+82c10dac,Abhinandan Singh,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=7,IPL 2025 auction list
+8361e524,SSB Magala,South Africa,true,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1373573 on 2023-09-12
+83c3e8e3,SH Johnson,Australia,true,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1466417 on 2025-02-22
+844e79d1,D Brevis,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+84d9c311,Ashutosh Sharma,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+85b3fab2,T Stubbs,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/4uWL0ZpUcDe51UAfaVq45m/44a89146cc35057b6e4cd1349761a012/IPL_2024_Auction_List_Nov_12.pdf#page=1,IPL 2024 auction list
+85e0cf10,M Prasidh Krishna,India,false,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1490232 on 2026-01-14
+85ec8e33,SS Iyer,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+871e9faf,Basil Thampi,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=4,IPL 2025 auction list
+872b03f7,A Badoni,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/3tHHAvCyjV0LHf4ywUCMJL/17e9f79968f333cebca7e66af5761330/VIVO-IPL-2021-Player-Auction-List.pdf#page=1,IPL 2021 auction list
+87e562a9,DJ Bravo,West Indies,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1273749 on 2021-11-06
+8998a68f,Sumit Kumar,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=6,IPL 2025 auction list
+8b3e9c7c,PP Shaw,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=1,IPL 2026 auction list
+8b5b6769,Harbhajan Singh,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/3tHHAvCyjV0LHf4ywUCMJL/17e9f79968f333cebca7e66af5761330/VIVO-IPL-2021-Player-Auction-List.pdf#page=1,IPL 2021 auction list
+8cf9814c,Mohammed Shami,India,false,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1466428 on 2025-03-09
+8d2c70ad,Kuldeep Yadav,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512745 on 2026-02-15
+8d92a2c3,MA Wood,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/3tHHAvCyjV0LHf4ywUCMJL/17e9f79968f333cebca7e66af5761330/VIVO-IPL-2021-Player-Auction-List.pdf#page=1,IPL 2021 auction list
+8db7f47f,RJW Topley,England,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1433373 on 2024-11-09
+8dc152d1,D Jansen,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+8e514b4c,Abdul Samad,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+8ee36b18,P Nissanka,Sri Lanka,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+8f6dd463,Azmatullah Omarzai,Afghanistan,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+9061a703,J Little,Ireland,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512740 on 2026-02-14
+90de905a,K Gowtham,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/3tHHAvCyjV0LHf4ywUCMJL/17e9f79968f333cebca7e66af5761330/VIVO-IPL-2021-Player-Auction-List.pdf#page=1,IPL 2021 auction list
+919a3be2,RR Pant,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+9219eff0,JDS Neesham,New Zealand,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/4uWL0ZpUcDe51UAfaVq45m/44a89146cc35057b6e4cd1349761a012/IPL_2024_Auction_List_Nov_12.pdf#page=2,IPL 2024 auction list
+92500ad5,SS Mishra,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=2,IPL 2026 auction list
+926c7443,SU Parakh,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+9385de2e,SS Prabhudessai,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=3,IPL 2026 auction list
+93b4fc78,MK Pandey,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+9418198b,P Simran Singh,India,false,https://www.wisden.com/amp/series/tata-ipl-2022/cricket-news/ipl-2022-auction-full-list-of-players-registered-for-the-mega-auction-indian-premier-league,Wisden 2022 IPL auction list
+9440ef41,Suyash Sharma,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+944533a5,KK Nair,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+970ddd24,Suryansh Shedge,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=6,IPL 2025 auction list
+97290faf,S Joseph,West Indies,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512770 on 2026-03-01
+983f2f61,Swapnil Singh,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=5,IPL 2027 auction list
+989889ff,JP Inglis,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=2,IPL 2026 auction list
+98ae73b1,PP Chawla,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+99258814,Gurnoor Brar,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+9948e262,HE van der Dussen,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=5,IPL 2025 auction list
+99b75528,JC Buttler,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+99d63244,KM Jadhav,India,false,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1187683 on 2020-02-08
+9a46c4e5,GD Phillips,New Zealand,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+9a5f2863,Mohit Rathee,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=3,IPL 2027 auction list
+9b6e1b3f,J Fraser-McGurk,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+9ca68676,AM Ghazanfar,Afghanistan,true,https://www.icc-cricket.com/rankings/96648/am-ghazanfar,ICC player profile
+9caf69a1,WG Jacks,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+9d430b40,SP Narine,West Indies,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1188623 on 2019-08-06
+9d704f6f,SZ Mulani,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=5,IPL 2026 auction list
+9d80c5e1,S Nadeem,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/i84JgHWTXB1sBKJnnYTJQ/ae2c10e65b6b601f4f065e0aed45deec/TATA_IPL_2023_Player_Auction_List.pdf#page=2,IPL 2023 auction list
+9e6032fa,DV Malewar,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=4,IPL 2027 auction list
+9e7225b0,Saurav Chauhan,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+9eb1455b,NT Ellis,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=5,IPL 2025 auction list
+9f77963a,Gulbadin Naib,Afghanistan,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=4,IPL 2026 auction list
+9fc0ef64,PJ Sangwan,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/3tHHAvCyjV0LHf4ywUCMJL/17e9f79968f333cebca7e66af5761330/VIVO-IPL-2021-Player-Auction-List.pdf#page=2,IPL 2021 auction list
+a03bba42,T Shamsi,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+a1d95bd8,LB Williams,South Africa,true,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1501898 on 2025-11-04
+a24be938,VR Iyer,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=1,IPL 2026 auction list
+a2f46292,KK Ahmed,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1442989 on 2024-07-30
+a343262c,JE Root,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/i84JgHWTXB1sBKJnnYTJQ/ae2c10e65b6b601f4f065e0aed45deec/TATA_IPL_2023_Player_Auction_List.pdf#page=1,IPL 2023 auction list
+a3b0600d,Aniket Verma,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=5,IPL 2025 auction list
+a457cfb5,Mayank Dagar,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=4,IPL 2026 auction list
+a4cc73aa,SV Samson,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512773 on 2026-03-08
+a4e37e47,S Dube,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/3tHHAvCyjV0LHf4ywUCMJL/17e9f79968f333cebca7e66af5761330/VIVO-IPL-2021-Player-Auction-List.pdf#page=1,IPL 2021 auction list
+a757b0d8,KA Pollard,West Indies,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1278681 on 2022-02-20
+a818c1be,TA Boult,New Zealand,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+a90e53ec,MW Short,Australia,true,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1535645 on 2026-05-30
+a97c8ec2,PWH de Silva,Sri Lanka,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+a9fd84fb,M Markande,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=2,IPL 2027 auction list
+aa5d8c9e,A Tomar,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=7,IPL 2025 auction list
+aa8d28ae,D Wiese,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=3,IPL 2027 auction list
+aad0c365,Nithish Kumar Reddy,India,false,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1490233 on 2026-01-18
+abb83e27,JM Bairstow,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=1,IPL 2026 auction list
+acc1aeda,SP Jackson,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/i84JgHWTXB1sBKJnnYTJQ/ae2c10e65b6b601f4f065e0aed45deec/TATA_IPL_2023_Player_Auction_List.pdf#page=2,IPL 2023 auction list
+acdc62f5,A Nortje,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+acee4cc4,Imran Tahir,South Africa,true,https://www.wisden.com/amp/series/tata-ipl-2022/cricket-news/ipl-2022-auction-full-list-of-players-registered-for-the-mega-auction-indian-premier-league,Wisden 2022 IPL auction list
+ad3b6e95,Abishek Porel,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+ad427b5c,Lalit Yadav,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=5,IPL 2027 auction list
+ad9c32a2,DJ Malan,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/i84JgHWTXB1sBKJnnYTJQ/ae2c10e65b6b601f4f065e0aed45deec/TATA_IPL_2023_Player_Auction_List.pdf#page=2,IPL 2023 auction list
+afa7e784,MS Wade,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/3tHHAvCyjV0LHf4ywUCMJL/17e9f79968f333cebca7e66af5761330/VIVO-IPL-2021-Player-Auction-List.pdf#page=3,IPL 2021 auction list
+b0482a1d,Tilak Varma,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512773 on 2026-03-08
+b0946605,AS Joseph,West Indies,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=4,IPL 2026 auction list
+b0f2baf4,Sanvir Singh,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=2,IPL 2027 auction list
+b17e2f24,KL Rahul,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+b1ad996b,MP Yadav,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1439895 on 2024-10-12
+b2b4f545,A Mhatre,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=5,IPL 2025 auction list
+b483905d,Akash Singh,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=4,IPL 2025 auction list
+b4b99816,Shubman Gill,India,false,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1490233 on 2026-01-18
+b4f5c2d9,KL Nagarkoti,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=1,IPL 2026 auction list
+b52ffbbd,FA Allen,West Indies,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/4uWL0ZpUcDe51UAfaVq45m/44a89146cc35057b6e4cd1349761a012/IPL_2024_Auction_List_Nov_12.pdf#page=2,IPL 2024 auction list
+b5797845,Priyansh Arya,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=5,IPL 2025 auction list
+b63e358a,RK Bhui,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=3,IPL 2026 auction list
+b681e71e,GJ Maxwell,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+b8527c3d,Rasikh Salam,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+b8d490fd,AJ Finch,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/3tHHAvCyjV0LHf4ywUCMJL/17e9f79968f333cebca7e66af5761330/VIVO-IPL-2021-Player-Auction-List.pdf#page=1,IPL 2021 auction list
+ba5e1069,R Ravindra,New Zealand,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+ba607b88,V Kohli,India,false,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1490233 on 2026-01-18
+ba6b2f91,RA Bawa,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=5,IPL 2025 auction list
+bafd0398,R Minz,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=3,IPL 2027 auction list
+bb351c23,MM Ali,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+bb965e9a,PK Garg,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+bbd41817,AD Russell,West Indies,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1472521 on 2025-07-22
+bcf325d2,Dhruv Jurel,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/3tHHAvCyjV0LHf4ywUCMJL/17e9f79968f333cebca7e66af5761330/VIVO-IPL-2021-Player-Auction-List.pdf#page=2,IPL 2021 auction list
+bd54eef5,N Jagadeesan,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/i84JgHWTXB1sBKJnnYTJQ/ae2c10e65b6b601f4f065e0aed45deec/TATA_IPL_2023_Player_Auction_List.pdf#page=1,IPL 2023 auction list
+be24ead0,Ramandeep Singh,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/4uWL0ZpUcDe51UAfaVq45m/44a89146cc35057b6e4cd1349761a012/IPL_2024_Auction_List_Nov_12.pdf#page=1,IPL 2024 auction list
+be869ccf,GHS Garton,England,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1256722 on 2022-01-26
+bf74b130,FH Allen,New Zealand,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512773 on 2026-03-08
+c03e2850,M Vohra,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=3,IPL 2027 auction list
+c03f1114,KD Karthik,India,false,https://www.wisden.com/amp/series/tata-ipl-2022/cricket-news/ipl-2022-auction-full-list-of-players-registered-for-the-mega-auction-indian-premier-league,Wisden 2022 IPL auction list
+c05edf8e,Harpreet Brar,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+c0c411cb,Naveen-ul-Haq,Afghanistan,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=4,IPL 2026 auction list
+c16d4035,SW Billings,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+c1e53c3f,R Smaran,India,false,https://www.iplt20.com/news/article/tata-ipl-2026-player-retentions-announced,IPL 2026 domestic retention list
+c27b5a0e,PVSN Raju,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=2,IPL 2027 auction list
+c2dd89ea,BR Sharath,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+c33d8116,Mohsin Khan,India,false,https://www.wisden.com/amp/series/tata-ipl-2022/cricket-news/ipl-2022-auction-full-list-of-players-registered-for-the-mega-auction-indian-premier-league,Wisden 2022 IPL auction list
+c38d3503,Shivam Mavi,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=2,IPL 2027 auction list
+c3a96caf,Mandeep Singh,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1007659 on 2016-06-22
+c3c92b42,RS Hangargekar,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=1,IPL 2026 auction list
+c4487b84,AB de Villiers,South Africa,true,https://cricsheet.org/downloads/tests_male_json.zip,Cricsheet international match 1075985 on 2018-04-03
+c5aef772,R Shepherd,West Indies,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512770 on 2026-03-01
+c695b423,PH Solanki,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=2,IPL 2026 auction list
+c740ea83,RM Patidar,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/3tHHAvCyjV0LHf4ywUCMJL/17e9f79968f333cebca7e66af5761330/VIVO-IPL-2021-Player-Auction-List.pdf#page=1,IPL 2021 auction list
+c7a995d3,R Sai Kishore,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+c8f5f961,Anuj Rawat,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+c96f6ac5,PWA Mulder,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=2,IPL 2027 auction list
+cad00a4d,RR Rossouw,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+caf69bf7,DR Sams,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=3,IPL 2027 auction list
+cb9b8664,W O'Rourke,New Zealand,true,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1528274 on 2026-04-23
+cbf58a86,SK Rasheed,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+cc1e8c68,UT Yadav,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=3,IPL 2027 auction list
+cc61ee8f,Gurjapneet Singh,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=4,IPL 2025 auction list
+cc777ffa,Abdul Basith,India,false,https://www.cricbuzz.com/cricket-series/ipl-2023/auction/players/22466,Cricbuzz IPL 2023 auction profile
+cd8d2859,DG Nalkande,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=3,IPL 2026 auction list
+cdc6bdba,S Sandeep Warrier,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=5,IPL 2026 auction list
+ce794613,T Natarajan,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+ce820073,Sandeep Sharma,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/i84JgHWTXB1sBKJnnYTJQ/ae2c10e65b6b601f4f065e0aed45deec/TATA_IPL_2023_Player_Auction_List.pdf#page=2,IPL 2023 auction list
+cf0ccafa,M Siddharth,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+cf59b3f0,Urvil Patel,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=4,IPL 2025 auction list
+d014d5ac,SE Rutherford,West Indies,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+d027ba9f,KS Williamson,New Zealand,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+d1a60072,N Wadhera,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+d1c36f5c,JJ Roy,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/i84JgHWTXB1sBKJnnYTJQ/ae2c10e65b6b601f4f065e0aed45deec/TATA_IPL_2023_Player_Auction_List.pdf#page=3,IPL 2023 auction list
+d2a6c0e6,EJG Morgan,England,true,https://www.wisden.com/amp/series/tata-ipl-2022/cricket-news/ipl-2022-auction-full-list-of-players-registered-for-the-mega-auction-indian-premier-league,Wisden 2022 IPL auction list
+d2a989fc,DS Kulkarni,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/i84JgHWTXB1sBKJnnYTJQ/ae2c10e65b6b601f4f065e0aed45deec/TATA_IPL_2023_Player_Auction_List.pdf#page=4,IPL 2023 auction list
+d3611425,LI Meriwala,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/4uWL0ZpUcDe51UAfaVq45m/44a89146cc35057b6e4cd1349761a012/IPL_2024_Auction_List_Nov_12.pdf#page=5,IPL 2024 auction list
+d45c29b1,Ashwani Kumar,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=4,IPL 2025 auction list
+d4d929b0,V Kaverappa,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=5,IPL 2027 auction list
+d5130a30,B Sai Sudharsan,India,false,https://cricsheet.org/downloads/tests_male_json.zip,Cricsheet international match 1479572 on 2025-11-26
+d621b427,Musheer Khan,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=5,IPL 2025 auction list
+d67d5f00,DA Miller,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=1,IPL 2026 auction list
+d7017798,A Raghuvanshi,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+d7423da1,Salil Arora,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=3,IPL 2026 auction list
+d8d67045,Akshat Raghuwanshi,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=3,IPL 2026 auction list
+d9273ee7,MP Stoinis,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+da934ee8,MK Lomror,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+dadbdb68,JA Duffy,New Zealand,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512773 on 2026-03-08
+db584dad,CH Gayle,West Indies,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1273749 on 2021-11-06
+dbe50b21,HH Pandya,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512773 on 2026-03-08
+dc9dd038,Sachin Baby,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+dcce6f09,DA Warner,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+dcf81436,S Kaul,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=7,IPL 2025 auction list
+dd7e9b3b,YV Dhull,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+de7d833e,D Madushanka,Sri Lanka,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512768 on 2026-02-28
+ded9240e,PJ Cummins,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/4uWL0ZpUcDe51UAfaVq45m/44a89146cc35057b6e4cd1349761a012/IPL_2024_Auction_List_Nov_12.pdf#page=1,IPL 2024 auction list
+dee07622,RS Ghosh,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=7,IPL 2025 auction list
+df064e1a,Ravi Bishnoi,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=1,IPL 2026 auction list
+df5a6881,DP Conway,New Zealand,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=1,IPL 2026 auction list
+dfc4d8b5,KW Richardson,Australia,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1389393 on 2023-11-28
+e087956b,BA Stokes,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+e148e6bd,PR Veer,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+e1b9f3a9,BJ Dwarshuis,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=2,IPL 2026 auction list
+e1d9ae9c,Shivam Singh,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=4,IPL 2025 auction list
+e2db2409,M Ashwin,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=3,IPL 2026 auction list
+e3851766,KS Rathore,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=3,IPL 2027 auction list
+e38bce7a,MG Bracewell,New Zealand,true,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1490233 on 2026-01-18
+e48a4814,Krish Bhagat,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+e4a0deae,MJ Santner,New Zealand,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=4,IPL 2025 auction list
+e4cdf230,AS Roy,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+e5437608,GF Linde,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=4,IPL 2026 auction list
+e62dd25d,K Rabada,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+e66732f8,RD Rickelton,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+e84ac20c,MJ Henry,New Zealand,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512773 on 2026-03-08
+e86754b2,TK Curran,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=2,IPL 2027 auction list
+e94915e6,SM Curran,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+e96801ea,MS Bhandage,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=4,IPL 2026 auction list
+e9c7f0d0,Fazalhaq Farooqi,Afghanistan,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=3,IPL 2027 auction list
+eaa76d3c,C Green,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=1,IPL 2026 auction list
+eade4650,DJ Mitchell,New Zealand,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+ebcfef83,Himmat Singh,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+ece7b6b3,PP Hinge,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=5,IPL 2026 auction list
+ed5a5510,P Dubey,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=3,IPL 2026 auction list
+ee1b6c27,N Thushara,Sri Lanka,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1514480 on 2026-01-07
+eef2536f,Avesh Khan,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+efc04be7,Noor Ahmad,Afghanistan,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+f088b960,SN Khan,India,false,https://cricsheet.org/downloads/tests_male_json.zip,Cricsheet international match 1439898 on 2024-11-03
+f0af99a7,D Ferreira,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+f12fe2a1,T Dahiya,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=2,IPL 2027 auction list
+f19ccfad,Washington Sundar,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=2,IPL 2025 auction list
+f1f99156,TH David,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+f24c6701,M Theekshana,Sri Lanka,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512768 on 2026-02-28
+f29185a1,Abhishek Sharma,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512773 on 2026-03-08
+f2c936d7,MJ Owen,Australia,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1519638 on 2026-02-01
+f6d8a7ab,K Kartikeya,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=2,IPL 2026 auction list
+f834dcfc,L Ngidi,South Africa,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512771 on 2026-03-04
+f836b33d,T Kohler-Cadmore,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+f89d3b11,Sameer Rizvi,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list
+f986ca1a,HV Patel,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1348640 on 2023-01-03
+f9e6e7ef,Shahbaz Ahmed,India,false,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1399117 on 2023-10-06
+fa2f1dde,K Khejroliya,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=5,IPL 2026 auction list
+fb2d1dda,N Rana,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf#page=1,IPL 2027 auction list
+fb5f69e4,M Tiwari,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=9,IPL 2025 auction list
+fb66ce1f,CH Morris,South Africa,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/3tHHAvCyjV0LHf4ywUCMJL/17e9f79968f333cebca7e66af5761330/VIVO-IPL-2021-Player-Auction-List.pdf#page=1,IPL 2021 auction list
+fcc21ace,A Kamboj,India,false,https://cricsheet.org/downloads/tests_male_json.zip,Cricsheet international match 1448352 on 2025-07-27
+fdf7491e,IC Porel,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf#page=5,IPL 2026 auction list
+fe11caa6,WP Saha,India,false,https://cricsheet.org/downloads/tests_male_json.zip,Cricsheet international match 1278675 on 2021-12-06
+fe366f34,C Connolly,Australia,true,https://cricsheet.org/downloads/t20s_male_json.zip,Cricsheet international match 1512748 on 2026-02-16
+fe93fd9d,RA Jadeja,India,false,https://cricsheet.org/downloads/odis_male_json.zip,Cricsheet international match 1490233 on 2026-01-18
+ff1e12a0,AJ Turner,Australia,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=3,IPL 2025 auction list
+ff1e68fa,B Indrajith,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=6,IPL 2025 auction list
+ffe699c0,CJ Jordan,England,true,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=8,IPL 2025 auction list
+fffa744b,Naman Dhir,India,false,https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf#page=1,IPL 2025 auction list

@@ -1,0 +1,4 @@
+Stadium backdrop
+Generated with the built-in imagegen tool on 2026-12-06.
+Prompt: Photorealistic cinematic cricket stadium at golden hour, low camera above striped emerald outfield, curved crowded pavilion, pale golden blue sky, sunlight from upper right, open left composition for typography, natural greens and warm sun, no text, logos or watermarks. Requested 3840x2160 landscape.
+The generator returned 1672x941 pixels. The delivered stadium-4k.jpg is a high-quality bicubic 3840x2160 export, not native 4K generation. stadium-mobile.jpg is a 1600x900 optimized export. JPEG quality 88. Source retained in Codex generated_images.

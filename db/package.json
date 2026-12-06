@@ -1,0 +1,14 @@
+{
+  "name": "@arena/db",
+  "private": true,
+  "type": "module",
+  "exports": "./src/database.ts",
+  "scripts": {
+    "migrate": "tsx src/admin.ts migrate",
+    "import-players": "tsx src/admin.ts import-players",
+    "compute-ratings": "python scripts/compute_ratings.py && tsx src/admin.ts compute-ratings",
+    "import-overseas": "tsx src/admin.ts import-overseas"
+  },
+  "dependencies": { "@arena/shared": "*", "csv-parse": "^7.0.3", "dotenv": "^17.2.3", "mysql2": "^3.16.0" },
+  "devDependencies": { "tsx": "^4.21.0" }
+}

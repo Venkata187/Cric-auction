@@ -1,0 +1,16 @@
+{
+  "minimumCareerMatches": 10,
+  "poolFromYear": 2021,
+  "shrinkageMatches": 20,
+  "wicketBonus": 4,
+  "keeperBonus": 0.6,
+  "impactWeight": 0.5,
+  "balanceBonus": 1,
+  "prices": [
+    { "minimum": 95, "tier": "S", "price": 200 },
+    { "minimum": 80, "tier": "A", "price": 150 },
+    { "minimum": 55, "tier": "B", "price": 100 },
+    { "minimum": 25, "tier": "C", "price": 50 },
+    { "minimum": 0, "tier": "D", "price": 30 }
+  ]
+}
